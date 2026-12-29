@@ -1,11 +1,11 @@
 {
   "version": 1,
   "weekOf": "2026-12-28",
-  "updatedAt": "2026-12-29T15:51:03+05:30",
+  "updatedAt": "2026-12-29T15:55:15+05:30",
   "notice": "",
   "timings": {
     "breakfast": {
-      "start": "07:30",
+      "start": "07:15",
       "end": "09:30"
     },
     "lunch": {
@@ -74,13 +74,10 @@
       "dinner": "Paneer Butter Masala, Dal Tadka, Roti, Steamed Rice"
     },
     "friday": {
-      "breakfast": "Mix Veg Paratha, Butter, Curd, Tea",
-      "lunch": "White Chole, Steamed Rice, Bhindi Masala, Roti, Salad",
-      "snacks": {
-        "boys": "Aloo Tikki Chaat, Tea",
-        "girls": "Bhel Puri, Nimbu Pani / Tea"
-      },
-      "dinner": "Malai Kofta, Dal Tadka, Roti, Jeera Rice, Custard"
+      "breakfast": "Poha, Jalebi, Boiled Egg / Banana, Milk, Tea",
+      "lunch": "Kadhi Pakora, Steamed Rice, Aloo Gobhi, Roti, Salad",
+      "snacks": "Veg Macaroni, Hot Tea / Coffee",
+      "dinner": "Mix Veg, Dal Makhani, Roti, Pulao, Gulab Jamun"
     },
     "saturday": {
       "breakfast": "Dosa, Sambhar, Chutney, Bread Toast, Tea",
