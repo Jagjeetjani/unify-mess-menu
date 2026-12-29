@@ -1,7 +1,7 @@
 {
   "version": 1,
   "weekOf": "2026-12-28",
-  "updatedAt": "2026-12-29T15:48:51+05:30",
+  "updatedAt": "2026-12-29T15:51:03+05:30",
   "notice": "",
   "timings": {
     "breakfast": {
@@ -43,7 +43,10 @@
     "monday": {
       "breakfast": "Aloo Paratha, Curd, Pickle, Tea",
       "lunch": "Rajma Masala, Jeera Rice, Roti, Boondi Raita, Salad",
-      "snacks": "Samosa, Green Chutney, Tea",
+      "snacks": {
+        "boys": "Samosa, Green Chutney, Tea",
+        "girls": "Bread Pakora, Tomato Ketchup, Tea"
+      },
       "dinner": "Paneer Butter Masala, Dal Tadka, Roti, Steamed Rice"
     },
     "tuesday": {
@@ -55,29 +58,38 @@
     "wednesday": {
       "breakfast": "Chole Bhature, Pickle, Tea",
       "lunch": "Black Dal, Aloo Jeera, Roti, Curd, Rice",
-      "snacks": "Pav Bhaji, Tea",
+      "snacks": {
+        "boys": "Pav Bhaji, Tea",
+        "girls": "Veg Cutlet, Mint Chutney, Tea"
+      },
       "dinner": "Kadai Paneer / Egg Curry, Dal Fry, Roti, Steamed Rice"
     },
     "thursday": {
-      "breakfast": "Parantha, spread, tea, Coffee",
-      "lunch": "Dal, Roti, Jeera Rice, Boondi Raita",
+      "breakfast": "Aloo Paratha, Curd, Pickle, Tea",
+      "lunch": "Rajma Masala, Jeera Rice, Roti, Boondi Raita, Salad",
       "snacks": {
-        "boys": "Samosa, Masala Tea",
-        "girls": "Chips, Masala Tea"
+        "boys": "Samosa, Green Chutney, Tea",
+        "girls": "Bread Pakora, Tomato Ketchup, Tea"
       },
-      "dinner": "Chicken, Yellow Dal, Roti, Veg Pulao, Kheer"
+      "dinner": "Paneer Butter Masala, Dal Tadka, Roti, Steamed Rice"
     },
     "friday": {
       "breakfast": "Mix Veg Paratha, Butter, Curd, Tea",
       "lunch": "White Chole, Steamed Rice, Bhindi Masala, Roti, Salad",
-      "snacks": "Aloo Tikki Chaat, Tea",
+      "snacks": {
+        "boys": "Aloo Tikki Chaat, Tea",
+        "girls": "Bhel Puri, Nimbu Pani / Tea"
+      },
       "dinner": "Malai Kofta, Dal Tadka, Roti, Jeera Rice, Custard"
     },
     "saturday": {
       "breakfast": "Dosa, Sambhar, Chutney, Bread Toast, Tea",
       "lunch": "Arhar Dal, Aloo Matar, Roti, Rice, Raita, Papad",
       "snacks": "Veg Sandwich, Tomato Ketchup, Tea",
-      "dinner": "Dal Makhani, Jeera Aloo, Roti, Veg Biryani, Raita"
+      "dinner": {
+        "boys": "Dal Makhani, Jeera Aloo, Roti, Veg Biryani, Raita",
+        "girls": "Dal Makhani, Matar Paneer, Roti, Veg Pulao, Raita"
+      }
     },
     "sunday": {
       "breakfast": "Poori, Aloo Sabzi, Halwa, Tea",
