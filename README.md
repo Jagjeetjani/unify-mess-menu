@@ -1,2 +1,3 @@
 # unify-mess-menu
-Public live weekly mess menu feed for Unify (zero PII)
+
+Public, zero-PII weekly hostel mess menu feed served via `raw.githubusercontent.com` and consumed by [`unify-academic-manager`](https://github.com/Jagjeetjani/unify-academic-manager) (with local caching and a bundled `assets/mess_menu.json` fallback when offline). The feed lives in [`mess_menu.json`](mess_menu.json) using a versioned JSON schema (`version`, `weekOf`, `updatedAt`, and an optional `notice` string), weekday and weekend meal windows (`timings` and `weekendTimings`, each specifying `start` and `end` times in 24-hour `HH:MM` format for `breakfast`, `lunch`, `snacks`, and `dinner`), and a `days` map keyed from `monday` through `sunday` where each meal entry is either a single string or a `{ "boys", "girls" }` object for split hostel menus.
